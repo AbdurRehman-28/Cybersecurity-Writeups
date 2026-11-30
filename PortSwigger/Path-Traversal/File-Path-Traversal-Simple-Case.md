@@ -3,15 +3,16 @@
 **OWASP 2025 category:** A01 Broken Access Control
 **Tools:** Burp Suite (Proxy, Repeater)
 
+
 ## Goal
 Retrieve the contents of `/etc/passwd` from the server by abusing a file-path parameter.
 
 ## Vulnerable endpoint
 The shop loads product images through a separate request:
 
-````
+~~~
 GET /image?filename=21.jpg
-````
+~~~
 
 The `filename` parameter is user-controlled and is used by the server to read a file from disk.
 
@@ -22,9 +23,9 @@ The `filename` parameter is user-controlled and is used by the server to read a 
 4. Replaced the `filename` value with `../../../etc/passwd` and sent the request.
 
 ## Payload
-````
+~~~
 GET /image?filename=../../../etc/passwd
-````
+~~~
 
 ## Result
 The server responded with `200 OK` and the body contained the real contents of `/etc/passwd` (user accounts such as `root`, `daemon`, `www-data`), which confirms the traversal worked.
@@ -47,7 +48,3 @@ An attacker can read any file the web server process has permission to open, suc
 - Look for any parameter that points to a file or path (`filename`, `file`, `doc`, `template`, `page`, `download`), not only this exact name.
 - Test the parameter in Repeater and read the response body, not only the rendered page.
 - Changing `productId` in the URL only helped me find a new image request; the vulnerability is in `/image?filename=`.
-````
-````
-
-The outer block uses four backticks so the inner three-backtick blocks copy correctly. Copy everything inside it, without the outer fence lines, into the GitHub file.
