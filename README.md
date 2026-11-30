@@ -13,9 +13,10 @@ Write-ups from TryHackMe rooms and challenges covering various areas of ethical 
 
 ## PortSwigger
 
-Write-ups from PortSwigger Web Security Academy labs focused on identifying and exploiting web application vulnerabilities.
+Write-ups from PortSwigger Web Security Academy labs focused on identifying and exploiting web application vulnerabilities. Each topic has its own folder containing the write-ups for its labs.
 
-*Write-ups coming soon.*
+- [Path Traversal](./PortSwigger/Path-Traversal/) 
+  - [File path traversal, simple case](./PortSwigger/Path-Traversal/File-Path-Traversal-Simple-Case.md)
 
 ## Disclaimer
 
