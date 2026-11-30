@@ -1,4 +1,4 @@
-# Path Traversal
+# Path Traversal |Server-Side Topic|
 
 Path traversal (also called directory traversal) is a vulnerability that lets an attacker read files outside the folder an application meant to expose. It happens when the app uses user-controlled input, such as a file name, to build a path on the server's filesystem without checking where that path really ends up.
 
