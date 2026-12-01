@@ -48,7 +48,7 @@ Comparing paths with `Path.startsWith` (instead of comparing strings) avoids a b
 | # | Lab | Write-up |
 |---|-----|----------|
 | 1 | File path traversal, simple case | [Write-up](./File-Path-Traversal-Simple-Case.md) |
-| 2 | File path traversal, traversal sequences blocked with absolute path bypass | Coming soon |
+| 2 | File path traversal, traversal sequences blocked with absolute path bypass | [Write-up](./Absolute-Path-Bypass.md) |
 | 3 | File path traversal, traversal sequences stripped non-recursively | Coming soon |
 | 4 | File path traversal, traversal sequences stripped with superfluous URL-decode | Coming soon |
 | 5 | File path traversal, validation of start of path | Coming soon |
