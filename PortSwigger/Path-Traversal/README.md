@@ -52,4 +52,4 @@ Comparing paths with `Path.startsWith` (instead of comparing strings) avoids a b
 | 3 | File path traversal, traversal sequences stripped non-recursively | [Write-up](./Non-Recursive-Strip-Bypass.md) |
 | 4 | File path traversal, traversal sequences stripped with superfluous URL-decode | [Write-up](./Double-URL-Decode-Bypass.md) |
 | 5 | File path traversal, validation of start of path | [Write-up](./Start-Of-Path-Validation-Bypass.md) |
-| 6 | File path traversal, validation of file extension with null byte bypass | Coming soon |
+| 6 | File path traversal, validation of file extension with null byte bypass | [Write-up](./Null-Byte-Extension-Bypass.md) |
