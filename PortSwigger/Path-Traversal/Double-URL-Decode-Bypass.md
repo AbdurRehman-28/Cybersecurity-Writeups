@@ -31,7 +31,7 @@ GET /image?filename=%252e%252e%252f%252e%252e%252f%252e%252e%252fetc/passwd
 The server responded with `200 OK` and the body contained the real contents of `/etc/passwd`, which confirms the bypass worked.
 
 ## Why it works
-The app decodes the input once and strips any `../` it finds in the decoded result. Double-encoding the sequence means the first decode only turns `%25` into `%`, producing `%2e%2e%2f`, which does not match `../` literally, so the strip filter finds nothing to remove. Later, the app decodes the value a second time before actually using it to open the file, and this second decode turns `%2e%2e%2f` into a real `../`. By the time the traversal sequence exists, the filter has already finished checking, so the sequence reaches the filesystem untouched.
+The app decodes the input and checks it for `../` only once, right after that first decode. Sending a double-encoded sequence (`%252e%252e%252f`) means the first decode only turns `%25` into `%`, producing `%2e%2e%2f` — which does not look like `../` yet, so the filter finds nothing to strip and lets it through. Later, in a separate part of the app (when the file is actually opened), the value is decoded a second time, and this time `%2e%2e%2f` becomes `../`. No filter runs at this second stage, so the traversal sequence reaches the filesystem untouched.
 
 ## Impact
 An attacker can read any file the web server process has permission to open, such as application source code, config files containing credentials or API keys, and OS files, even when the app decodes input and strips traversal sequences.
