@@ -48,7 +48,7 @@ Sometimes these combine: a user may escalate horizontally into another account, 
 | # | Lab | Write-up |
 |---|-----|----------|
 | 1 | Unprotected admin functionality | [Write-up](./Unprotected-Admin-Functionality.md) |
-| 2 | Unprotected admin functionality with unpredictable URL | Coming soon |
+| 2 | Unprotected admin functionality with unpredictable URL | [Write-up](./Unprotected-Admin-Unpredictable-URL.md) |
 | 3 | User role controlled by request parameter | Coming soon |
 | 4 | User role can be modified in user profile | Coming soon |
 | 5 | User ID controlled by request parameter | Coming soon |
