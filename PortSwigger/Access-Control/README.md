@@ -57,6 +57,6 @@ Sometimes these combine: a user may escalate horizontally into another account, 
 | 8 | User ID controlled by request parameter, with unpredictable user IDs | [Write-up](./User-ID-Unpredictable.md) |
 | 9 | User ID controlled by request parameter with data leakage in redirect | [Write-up](./Data-Leakage-In-Redirect.md) |
 | 10 | User ID controlled by request parameter with password disclosure | [Write-up](./Password-Disclosure-Via-IDOR.md) |
-| 11 | Method-based access control can be circumvented | Coming soon |
+| 11 | Insecure direct object references | [Write-up](./Insecure-Direct-Object-References.md) |
 | 12 | Multi-step process with no access control on one step | Coming soon |
 | 13 | Referer-based access control | Coming soon |
