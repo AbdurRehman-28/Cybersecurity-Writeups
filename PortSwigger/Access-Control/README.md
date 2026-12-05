@@ -50,7 +50,7 @@ Sometimes these combine: a user may escalate horizontally into another account, 
 | 1 | Unprotected admin functionality | [Write-up](./Unprotected-Admin-Functionality.md) |
 | 2 | Unprotected admin functionality with unpredictable URL | [Write-up](./Unprotected-Admin-Unpredictable-URL.md) |
 | 3 | User role controlled by request parameter | [Write-up](./User-Role-Request-Parameter.md) |
-| 4 | User role can be modified in user profile | Coming soon |
+| 4 | User role can be modified in user profile | [Write-up](./User-Role-Profile-Modification.md) |
 | 5 | User ID controlled by request parameter | Coming soon |
 | 6 | User ID controlled by request parameter, with unpredictable user IDs | Coming soon |
 | 7 | User ID controlled by request parameter with data leakage in redirect | Coming soon |
