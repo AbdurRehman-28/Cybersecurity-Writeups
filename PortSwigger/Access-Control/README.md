@@ -59,4 +59,4 @@ Sometimes these combine: a user may escalate horizontally into another account, 
 | 10 | User ID controlled by request parameter with password disclosure | [Write-up](./Password-Disclosure-Via-IDOR.md) |
 | 11 | Insecure direct object references | [Write-up](./Insecure-Direct-Object-References.md) |
 | 12 | Multi-step process with no access control on one step | [Write-up](./Multi-Step-Process-No-Access-Control.md) |
-| 13 | Referer-based access control | Coming soon |
+| 13 | Referer-based access control | [Write-up](./Referer-Based-Access-Control.md) |
