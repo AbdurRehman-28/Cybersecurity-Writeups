@@ -31,7 +31,7 @@ Note: the attacker never sees or steals the victim's cookie. The browser attache
 | 1 | CSRF vulnerability with no defenses | [Write-up](./No-Defenses.md) |
 | 2 | CSRF where token validation depends on request method | [Write-up](./Token-Validation-Request-Method.md) |
 | 3 | CSRF where token validation depends on token being present | [Write-up](./Token-Validation-Depends-On-Presence.md) |
-| 4 | CSRF where token is not tied to user session | Coming soon |
+| 4 | CSRF where token is not tied to user session | [Write-up](./Token-Not-Tied-To-Session.md) |
 | 5 | CSRF where token is tied to non-session cookie | Coming soon |
 | 6 | CSRF where token is duplicated in cookie | Coming soon |
 | 7 | SameSite Lax bypass via method override | Coming soon |
