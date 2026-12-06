@@ -28,7 +28,7 @@ Note: the attacker never sees or steals the victim's cookie. The browser attache
 
 | # | Lab | Write-up |
 |---|-----|----------|
-| 1 | CSRF vulnerability with no defenses | Coming soon |
+| 1 | CSRF vulnerability with no defenses | [Write-up](./No-Defenses.md) |
 | 2 | CSRF where token validation depends on request method | Coming soon |
 | 3 | CSRF where token validation depends on token being present | Coming soon |
 | 4 | CSRF where token is not tied to user session | Coming soon |
