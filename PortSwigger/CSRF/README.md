@@ -1,4 +1,4 @@
-# CSRF (Cross-Site Request Forgery) | Client-Side |
+# CSRF (Cross-Site Request Forgery) | Client-Side Topic |
 
 CSRF tricks a logged-in user's browser into sending a request they didn't intend to send, to a site they are already authenticated with. It targets the browser's automatic cookie-attaching behavior, not the user's judgment, so the user usually doesn't realize anything happened.
 
