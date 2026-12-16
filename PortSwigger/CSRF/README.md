@@ -22,7 +22,23 @@ Note: the attacker never sees or steals the victim's cookie. The browser attache
 - **SameSite cookies:** a browser-level setting that withholds cookies on certain cross-site requests. `SameSite=Lax` (Chrome's default since 2021) blocks cookies on background/script-triggered cross-site requests (like an auto-submitting form), but still allows cookies on a top-level navigation, such as the user clicking a plain link. If the vulnerable action can be triggered with a simple `GET` request, an attacker can bypass `Lax` by using a clickable link instead of an auto-submitting form.
 - **Referer-based validation:** checking the `Referer` header to confirm a request came from the application's own domain. Weak because the header is client-controlled; a sloppy check (e.g., checking if the domain appears anywhere in the string) can be bypassed with a crafted domain, and some techniques can suppress the header entirely.
 
-## Labs
+## Site vs Origin
+
+- **Origin:** scheme + hostname + port, must match exactly. `https://app.lms.com` and `https://api.lms.com` are different origins (different hostname).
+- **Site:** just the registrable domain (eTLD+1), ignoring scheme, subdomain, and port. `https://app.lms.com` and `https://api.lms.com` are the *same site* (`lms.com`), even though they are different origins.
+- SameSite cookie rules operate at the **site** level, not the origin level. A request from `app.lms.com` to `api.lms.com` is same-site, so the cookie is still attached, even though the two are different origins. This matters for sibling-domain CSRF bypasses, where an attacker abuses a related subdomain (same site, different origin) to attack the main application.
+
+## SameSite values: Strict, Lax, None
+
+| Value | Cross-site background request (auto-form, script, image) | Cross-site top-level navigation (clicking a link) |
+|---|---|---|
+| `Strict` | Blocked | Blocked |
+| `Lax` (Chrome default) | Blocked | **Allowed** |
+| `None` | Allowed | Allowed |
+
+- **Strict:** the cookie is only sent when the request originates from the same site. Even clicking a plain link from another site withholds the cookie on that first request.
+- **Lax:** the cookie is sent if the browser is navigating *to* the site (e.g., clicking a link, a real top-level navigation with a safe method like GET). It is withheld if a different site sends a request to it in the background while the user stays on that other site (auto-submitting form, script, image tag).
+- **None:** the cookie is sent on every request, cross-site or not, no restriction at all. Must be paired with the `Secure` flag (HTTPS only). Effectively removes SameSite protection; relies entirely on other defenses like CSRF tokens.
 
 ## Labs
 
