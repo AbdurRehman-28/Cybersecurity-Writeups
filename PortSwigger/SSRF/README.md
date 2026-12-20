@@ -37,4 +37,4 @@ SSRF lets an attacker make the server itself send a request to a destination the
 | 3 | SSRF with blacklist-based input filter | [Write-up](./Blacklist-Based-Filter-Bypass.md) |
 | 4 | SSRF with filter bypass via open redirection vulnerability | Coming soon |
 | 5 | Blind SSRF with out-of-band detection | Coming soon |
-| 6 | SSRF with whitelist-based input filter | Coming soon |
+| 6 | SSRF with whitelist-based input filter | [Write-up](./Whitelist-Based-Filter-Bypass.md) |
