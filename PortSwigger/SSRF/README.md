@@ -11,11 +11,17 @@ SSRF lets an attacker make the server itself send a request to a destination the
 3. The server, trusting the input, makes the request on the attacker's behalf, since the request genuinely originates from inside the trusted network.
 4. The response (or its effects) may be returned to the attacker, or the request itself may trigger an action (e.g., hitting an internal, unauthenticated admin API).
 
-## Why it's dangerous
+## Two core attack scenarios
 
-- Internal networks often have far weaker (or no) access control, assuming only trusted internal services can reach them.
-- Cloud environments often expose sensitive metadata (credentials, instance information) via an internal-only URL that is normally unreachable from the public internet, but is reachable from the server itself.
-- SSRF can be used to port-scan an internal network, read internal-only files/services, or chain into further attacks.
+- **Connecting to internal-only services:** the attacker points the vulnerable feature at an internal address (an admin panel, an internal API, a cloud metadata endpoint). These systems are normally unreachable from outside the network, so they often have weak or no authentication, assuming only trusted internal traffic can reach them.
+- **Connecting to an arbitrary external, attacker-controlled system:** the attacker points the vulnerable feature at their own server instead. If the application's HTTP client automatically attaches sensitive headers (e.g., internal API keys, authorization tokens) to its outbound requests regardless of destination, those credentials get sent straight to the attacker's server and can be captured there.
+
+## Impact
+
+- Unauthorized access to internal data or functionality (the most common Academy lab scenario).
+- Leaking sensitive credentials when the server is redirected to an attacker-controlled external destination.
+- In some situations, arbitrary command execution, but only as a consequence of SSRF reaching a separately vulnerable internal service (e.g., an unauthenticated internal panel, or an internal service vulnerable to deserialization/command injection); SSRF itself does not cause code execution directly.
+- Onward attacks against third-party systems, with the vulnerable organization's server IP as the apparent source, which can mislead attribution or damage that organization's reputation/IP standing.
 
 ## Common defenses and how they can fail
 
