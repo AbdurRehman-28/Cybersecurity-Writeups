@@ -33,7 +33,7 @@ SSRF lets an attacker make the server itself send a request to a destination the
 | # | Lab | Write-up |
 |---|-----|----------|
 | 1 | Basic SSRF against the local server | [Write-up](./Basic-SSRF-Local-Server.md) |
-| 2 | Basic SSRF against another back-end system | Coming soon |
+| 2 | Basic SSRF against another back-end system | [Write-up](./Basic-SSRF-Backend-System.md) |
 | 3 | SSRF with blacklist-based input filter | Coming soon |
 | 4 | SSRF with filter bypass via open redirection vulnerability | Coming soon |
 | 5 | Blind SSRF with out-of-band detection | Coming soon |
