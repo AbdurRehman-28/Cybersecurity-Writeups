@@ -52,6 +52,5 @@ Note: the attacker never sees or steals the victim's cookie. The browser attache
 | 6 | CSRF where token is duplicated in cookie | [Write-up](./Token-Duplicated-In-Cookie.md) |
 | 7 | SameSite Lax bypass via method override | [Write-up](./SameSite-Lax-Method-Override.md) |
 | 8 | SameSite Strict bypass via client-side redirect | [Write-up](./SameSite-Strict-Client-Side-Redirect.md) |
-| 9 | SameSite Strict bypass via sibling domain | Coming soon |
 | 9 | CSRF where Referer validation depends on header being present | [Write-up](./Referer-Validation-Depends-On-Presence.md) |
 | 11 | CSRF with broken Referer validation | Coming soon |
