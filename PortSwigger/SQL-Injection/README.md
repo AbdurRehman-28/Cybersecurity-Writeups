@@ -67,7 +67,7 @@ For parameterization to actually work, the query string must always be a hard-co
 
 | # | Lab | Write-up |
 |---|-----|----------|
-| 1 | SQL injection vulnerability in WHERE clause allowing retrieval of hidden data | Coming soon |
+| 1 | SQL injection vulnerability in WHERE clause allowing retrieval of hidden data | [Write-up](./SQL-injection-vulnerability-in-WHERE-clause.md) |
 | 2 | SQL injection vulnerability allowing login bypass | Coming soon |
 | 3 | SQL injection UNION attack, determining the number of columns returned by the query | Coming soon |
 | 4 | SQL injection UNION attack, finding a column containing text | Coming soon |
