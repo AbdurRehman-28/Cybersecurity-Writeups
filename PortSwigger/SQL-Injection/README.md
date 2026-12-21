@@ -64,11 +64,11 @@ This works for untrusted input used as a *value* (in a `WHERE` clause, or values
 For parameterization to actually work, the query string must always be a hard-coded constant, never built from any variable data. Deciding case-by-case which inputs are "safe enough" to concatenate directly is risky, since it's easy to misjudge where data originated, or for a later code change to introduce untrusted input into something previously assumed safe.
 
 ## Labs
-
+SQL injection vulnerability allowing login bypass
 | # | Lab | Write-up |
 |---|-----|----------|
 | 1 | SQL injection vulnerability in WHERE clause allowing retrieval of hidden data | [Write-up](./SQL-injection-vulnerability-in-WHERE-clause.md) |
-| 2 | SQL injection vulnerability allowing login bypass | Coming soon |
+| 2 | SQL injection vulnerability allowing login bypass | [Write-up](./SQL-injection-vulnerability-allowing-login-bypass.md) |
 | 3 | SQL injection UNION attack, determining the number of columns returned by the query | Coming soon |
 | 4 | SQL injection UNION attack, finding a column containing text | Coming soon |
 | 5 | SQL injection UNION attack, retrieving data from other tables | Coming soon |
