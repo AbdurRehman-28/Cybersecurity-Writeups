@@ -75,7 +75,7 @@ For parameterization to actually work, the query string must always be a hard-co
 | 6 | SQL injection UNION attack, retrieving multiple values in a single column | [Write-up](./UNION-Multiple-Values-Single-Column.md) |
 | 7 | SQL injection attack, querying the database type and version on Oracle | [Write-up](./Database-Version-Oracle.md) |
 | 8 | SQL injection attack, querying the database type and version on MySQL and Microsoft | [Write-up](./Database-Version-MySQL-MSSQL.md) |
-| 9 | SQL injection attack, listing the database contents on non-Oracle databases | Coming soon |
+| 9 | SQL injection attack, listing the database contents on non-Oracle databases | [Write-up](./Listing-Database-Contents-Non-Oracle.md) |
 | 10 | SQL injection attack, listing the database contents on Oracle | Coming soon |
 | 11 | Blind SQL injection with conditional responses | Coming soon |
 | 12 | Blind SQL injection with conditional errors | Coming soon |
