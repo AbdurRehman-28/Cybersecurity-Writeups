@@ -76,7 +76,7 @@ For parameterization to actually work, the query string must always be a hard-co
 | 7 | SQL injection attack, querying the database type and version on Oracle | [Write-up](./Database-Version-Oracle.md) |
 | 8 | SQL injection attack, querying the database type and version on MySQL and Microsoft | [Write-up](./Database-Version-MySQL-MSSQL.md) |
 | 9 | SQL injection attack, listing the database contents on non-Oracle databases | [Write-up](./Listing-Database-Contents-Non-Oracle.md) |
-| 10 | SQL injection attack, listing the database contents on Oracle | Coming soon |
+| 10 | SQL injection attack, listing the database contents on Oracle | [Write-up](./Listing-Database-Contents-Oracle.md) |
 | 11 | Blind SQL injection with conditional responses | Coming soon |
 | 12 | Blind SQL injection with conditional errors | Coming soon |
 | 13 | Visible error-based SQL injection | Coming soon |
