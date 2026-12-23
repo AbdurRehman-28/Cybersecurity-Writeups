@@ -72,7 +72,7 @@ For parameterization to actually work, the query string must always be a hard-co
 | 3 | SQL injection UNION attack, determining the number of columns returned by the query | [Write-up](./UNION-Determine-Column-Count.md) |
 | 4 | SQL injection UNION attack, finding a column containing text | [Write-up](./UNION-Finding-Text-Column.md) |
 | 5 | SQL injection UNION attack, retrieving data from other tables | [Write-up](./UNION-Retrieve-Other-Tables.md) |
-| 6 | SQL injection UNION attack, retrieving multiple values in a single column | Coming soon |
+| 6 | SQL injection UNION attack, retrieving multiple values in a single column | [Write-up](./UNION-Multiple-Values-Single-Column.md) |
 | 7 | SQL injection attack, querying the database type and version on Oracle | Coming soon |
 | 8 | SQL injection attack, querying the database type and version on MySQL and Microsoft | Coming soon |
 | 9 | SQL injection attack, listing the database contents on non-Oracle databases | Coming soon |
