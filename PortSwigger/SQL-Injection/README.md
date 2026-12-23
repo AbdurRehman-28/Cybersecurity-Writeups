@@ -70,7 +70,7 @@ For parameterization to actually work, the query string must always be a hard-co
 | 1 | SQL injection vulnerability in WHERE clause allowing retrieval of hidden data | [Write-up](./SQL-injection-vulnerability-in-WHERE-clause.md) |
 | 2 | SQL injection vulnerability allowing login bypass | [Write-up](./SQL-injection-vulnerability-allowing-login-bypass.md) |
 | 3 | SQL injection UNION attack, determining the number of columns returned by the query | [Write-up](./UNION-Determine-Column-Count.md) |
-| 4 | SQL injection UNION attack, finding a column containing text | [Write-up](./Finding-a-Column-Containing-Text.md) |
+| 4 | SQL injection UNION attack, finding a column containing text | [Write-up](./UNION-Finding-Text-Column.md) |
 | 5 | SQL injection UNION attack, retrieving data from other tables | Coming soon |
 | 6 | SQL injection UNION attack, retrieving multiple values in a single column | Coming soon |
 | 7 | SQL injection attack, querying the database type and version on Oracle | Coming soon |
