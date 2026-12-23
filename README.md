@@ -19,6 +19,7 @@ Write-ups from PortSwigger Web Security Academy labs focused on identifying and 
 - [CSRF](./PortSwigger/CSRF/)
 - [Path Traversal](./PortSwigger/Path-Traversal/) 
 - [SSRF](./PortSwigger/SSRF/) 
+- [SQL Injection](./PortSwigger/SQL-Injection/) 
 
 
 ## Disclaimer
