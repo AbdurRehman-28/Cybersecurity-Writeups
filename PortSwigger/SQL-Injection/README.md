@@ -78,7 +78,7 @@ For parameterization to actually work, the query string must always be a hard-co
 | 9 | SQL injection attack, listing the database contents on non-Oracle databases | [Write-up](./Listing-Database-Contents-Non-Oracle.md) |
 | 10 | SQL injection attack, listing the database contents on Oracle | [Write-up](./Listing-Database-Contents-Oracle.md) |
 | 11 | Blind SQL injection with conditional responses | [Write-up](./Blind-SQLi-Conditional-Responses.md) |
-| 12 | Blind SQL injection with conditional errors | [Write-up]|
+| 12 | Blind SQL injection with conditional errors | [Write-up](./Blind-SQLi-Conditional-Errors.md) |
 | 13 | Visible error-based SQL injection | [Write-up](./Visible-Error-Based.md) |
 | 14 | Blind SQL injection with time delays | [Write-up](./Blind-SQLi-Time-Delays-Basic.md) |
 | 15 | Blind SQL injection with time delays and information retrieval | [Write-up](./Blind-SQLi-Time-Delays-Extraction.md) |
