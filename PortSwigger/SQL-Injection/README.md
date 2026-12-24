@@ -82,6 +82,4 @@ For parameterization to actually work, the query string must always be a hard-co
 | 13 | Visible error-based SQL injection | [Write-up](./Visible-Error-Based.md) |
 | 14 | Blind SQL injection with time delays | [Write-up](./Blind-SQLi-Time-Delays-Basic.md) |
 | 15 | Blind SQL injection with time delays and information retrieval | [Write-up](./Blind-SQLi-Time-Delays-Extraction.md) |
-| 16 | Blind SQL injection with out-of-band interaction | Coming soon |
-| 17 | Blind SQL injection with out-of-band data exfiltration | Coming soon |
-| 18 | SQL injection with filter bypass via XML encoding | [Write-up](./WAF-Bypass-XML-Encoding.md) |
+| 16 | SQL injection with filter bypass via XML encoding | [Write-up](./WAF-Bypass-XML-Encoding.md) |
