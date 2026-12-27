@@ -7,14 +7,38 @@ XSS lets an attacker inject malicious JavaScript into a page that other users vi
 ## Types of XSS
 
 - **Reflected XSS:** the malicious script comes from the current HTTP request (e.g., a URL parameter) and is reflected back in the immediate response, with no storage. Requires tricking a victim into clicking a crafted link.
+
+  **Example:** a search page shows `You searched for: <search term>`. If the app builds this as:
+  ~~~
+  https://insecure-website.com/search?term=<script>alert(1)</script>
+  ~~~
+  and the response includes `You searched for: <script>alert(1)</script>` with no encoding, the script executes the moment the victim loads that URL. The attacker sends the victim this crafted link (email, chat message), and it only fires for whoever clicks it, nothing is saved on the server.
+
 - **Stored XSS:** the malicious script is saved by the application (e.g., in a comment, profile field) and served to other users later, whenever they view the affected page. More dangerous since it doesn't require a crafted link, any visitor is affected.
+
+  **Example:** a blog's comment box lets a user submit:
+  ~~~html
+  <script>alert(document.cookie)</script>
+  ~~~
+  If the app stores this comment as-is and later renders it on the post's page for every visitor, the script runs automatically for anyone who simply views that blog post, no link-clicking or social engineering needed at all.
+
 - **DOM-based XSS:** the vulnerability exists entirely in client-side JavaScript; the payload never necessarily reaches the server, it's processed and inserted into the page purely by the browser's own JavaScript (e.g., reading `location.hash` and writing it to the page without sanitization).
+
+  **Example:** a page's own JavaScript contains:
+  ~~~javascript
+  document.getElementById("welcome").innerHTML = "Welcome, " + location.search.split("=")[1];
+  ~~~
+  If the attacker sends:
+  ~~~
+  https://insecure-website.com/?name=<img src=x onerror=alert(1)>
+  ~~~
+  the browser's own script reads `location.search` and writes it directly into the page via `innerHTML`, with no server involvement at all in processing that value, the vulnerability lives entirely in the client-side code.
 
 ## Basic payload
 
-```html
+~~~html
 <script>alert(1)</script>
-```
+~~~
 `alert(1)` is the standard, harmless proof-of-concept payload, confirming script execution without doing anything malicious. Real attacks would instead steal cookies, log keystrokes, or perform actions as the victim.
 
 ## Common filter bypass techniques
