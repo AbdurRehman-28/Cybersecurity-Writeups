@@ -57,7 +57,7 @@ XSS lets an attacker inject malicious JavaScript into a page that other users vi
 
 | # | Lab | Write-up |
 |---|-----|----------|
-| 1 | Reflected XSS into HTML context with nothing encoded | Coming soon |
+| 1 | Reflected XSS into HTML context with nothing encoded | [Write-up](./Reflected-HTML-No-Encoding.md) |
 | 2 | Stored XSS into HTML context with nothing encoded | Coming soon |
 | 3 | DOM XSS in document.write sink using source location.search | Coming soon |
 | 4 | DOM XSS in innerHTML sink using source location.search | Coming soon |
